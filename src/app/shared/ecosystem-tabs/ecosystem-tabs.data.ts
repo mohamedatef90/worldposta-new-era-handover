@@ -147,7 +147,8 @@ export interface ConsoleView {
   readonly stats: readonly ConsoleStat[];
   readonly rows: readonly ConsoleRow[];
   /*
-   * The CloudEdge views mirror real CloudEdge console screens, so they can carry the page furniture those screens have.
+   * The CloudEdge views mirror real console screens (see the cloudedge repo in
+   * CLAUDE.md), so they can carry the page furniture those screens have.
    */
   /** The page's one-line description, shown under the title instead of the count. */
   readonly subtitle?: string;

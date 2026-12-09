@@ -79,7 +79,7 @@ export class Home {
 
   /**
    * Hero console screenshot for the active theme. Screenshots ship as a
-   * light/dark pair — a single-theme shot is a slab of the
+   * light/dark pair (see AGENT.md) — a single-theme shot is a slab of the
    * wrong brightness on the opposite background.
    */
   protected readonly heroConsoleImage = computed(() =>

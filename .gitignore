@@ -46,7 +46,8 @@ Thumbs.db
 # Deployment
 .vercel
 
-# Local tooling state (machine-specific, not source)
+# Local agent/tooling state (machine-specific, not source)
+.claude/settings.local.json
 .tifo/
 .playwright-mcp/
 
