@@ -5,7 +5,7 @@ import type { IconDefinition } from '@fortawesome/fontawesome-svg-core';
 import {
   faArrowRight, faCoins, faBookOpen, faBuilding, faCloud, faComments, faEnvelope, faEnvelopeOpenText, faFolderOpen,
   faGears, faHandshake, faHeadset, faLayerGroup, faMobileScreen, faPaperPlane, faPeopleGroup, faRightLeft, faRobot, faScrewdriverWrench,
-  faServer, faShieldHalved, faTableColumns, faTrophy, faUserShield, faBucket, faFingerprint, faClipboardList, faNoteSticky, faImage,
+  faServer, faShieldHalved, faTableColumns, faTrophy, faUserShield, faBucket, faFingerprint, faClipboardList, faNoteSticky, faImage, faPlug,
 } from '@fortawesome/free-solid-svg-icons';
 
 interface NavItem { readonly name: string; readonly description: string; readonly href: string; readonly icon: IconDefinition; }
@@ -64,6 +64,7 @@ export class MainNavLinksComponent {
       intro: 'Secure business email, files and team chat that work together in one suite.',
       overview: { label: 'Explore Posta Workspace', href: '/posta' },
       groups: [{ title: 'Email & collaboration', items: [
+        { name: 'Posta Workspace', description: 'All your work, one workspace, one sign-in', href: '/posta-workspace', icon: faLayerGroup },
         { name: 'Posta Mail', description: 'Secure business email on your own domain', href: '/posta', icon: faEnvelopeOpenText },
         { name: 'Posta Drive', description: 'Files, sharing and team collaboration', href: '/drive', icon: faFolderOpen },
         { name: 'Posta Link', description: 'Team chat and video meetings', href: '/link', icon: faComments },
@@ -74,6 +75,7 @@ export class MainNavLinksComponent {
     },
     { id: 'posta-gate', label: 'Posta Gate', icon: faShieldHalved, tagline: 'Email Gateway & Security', href: '/posta-gate-security' },
     { id: 'mobile-apps', label: 'Mobile Apps', icon: faMobileScreen, tagline: 'WorldPosta on your phone', href: '/mobile-apps' },
+    { id: 'posta-mcp', label: 'Posta MCP', icon: faPlug, tagline: 'Connect your AI apps', href: '/posta-mcp' },
     {
       id: 'service-provider', label: 'Service Provider', icon: faHandshake, tagline: 'Managed Services & Support',
       intro: 'Managed IT, security and migration from WPSYS, plus the platform service providers run their email business on.',
